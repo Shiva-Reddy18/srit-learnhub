@@ -1,0 +1,49 @@
+﻿# Dependencies and generated output
+node_modules/
+dist/
+dist-ssr/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+*.env
+*.env.*
+secrets/
+secrets.*
+*.secrets
+*.secret
+service-role*
+*service_role*
+*service-role*
+*credentials*
+*.pem
+*.key
+*.p12
+*.pfx
+*.tfstate
+*.tfstate.*
+
+# Supabase local state and private project config
+supabase/.temp/
+supabase/.branches/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Editor and OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

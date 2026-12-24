@@ -1,0 +1,5 @@
+﻿[auth]
+enable_signup = false
+
+[functions.admin-user-management]
+verify_jwt = true
